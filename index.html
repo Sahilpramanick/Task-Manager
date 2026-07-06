@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main>
+        <nav>
+            <h1>Task Manager</h1>
+            <button class="theme">Toggle Theme</button>
+        </nav>
+
+        <div id="task">
+            <form id="task-form">
+                <input type="text" id="task-input" placeholder="Enter Task">
+                <select id="category">
+                    <option value="">Select Category</option>
+                    <option value="Work">Work</option>
+                    <option value="Study">Study</option>
+                    <option value="personal">Personal</option>
+                </select>
+                <button id="add">Add Task</button>
+            </form>
+            <div class="allTask">
+
+            </div>
+        </div>
+        <section class="event-demo">
+            <h2>Event Bubbling &amp; Capturing Demo</h2>
+            <p class="event-demo-hint">Click the button below and watch the order in the log (and console).</p>
+
+            <div class="grandparent">
+                grandparent
+                <div class="parent">
+                    parent
+                    <button class="child">Click me</button>
+                </div>
+            </div>
+
+            <div class="event-log-panel">
+                <div class="event-log-header">
+                    <h3>Event Log</h3>
+                    <button id="clear-log" type="button">Clear</button>
+                </div>
+                <div id="event-log"></div>
+            </div>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
